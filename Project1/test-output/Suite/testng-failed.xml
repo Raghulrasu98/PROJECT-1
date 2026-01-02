@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="apptest.UIandResponsiveness">
+        <methods>
+          <include name="websitelaunch"/>
+          <include name="verifyContactFormAlignment"/>
+          <include name="websitedown"/>
+        </methods>
+      </class> <!-- apptest.UIandResponsiveness -->
+      <class name="apptest.EditContactFunctionality">
+        <methods>
+          <include name="websitelaunch"/>
+          <include name="verifyvalidation"/>
+          <include name="websitedown"/>
+          <include name="editoldcontact"/>
+        </methods>
+      </class> <!-- apptest.EditContactFunctionality -->
+      <class name="apptest.Signup">
+        <methods>
+          <include name="websitelaunch"/>
+          <include name="websitedown"/>
+          <include name="validinputs"/>
+        </methods>
+      </class> <!-- apptest.Signup -->
+      <class name="apptest.SessionAndNavigation">
+        <methods>
+          <include name="refresh"/>
+          <include name="websitelaunch"/>
+          <include name="websitedown"/>
+          <include name="navigationafterlogout"/>
+        </methods>
+      </class> <!-- apptest.SessionAndNavigation -->
+      <class name="apptest.InputValidationAndSecurity">
+        <methods>
+          <include name="verifyUnicodeAndEmojisInAddressField"/>
+          <include name="websitelaunch"/>
+          <include name="websitedown"/>
+        </methods>
+      </class> <!-- apptest.InputValidationAndSecurity -->
+      <class name="apptest.DeleteContactFunctionality">
+        <methods>
+          <include name="contactdelete"/>
+          <include name="websitelaunch"/>
+          <include name="websitedown"/>
+        </methods>
+      </class> <!-- apptest.DeleteContactFunctionality -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

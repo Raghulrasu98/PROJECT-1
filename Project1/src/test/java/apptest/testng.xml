@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="apptest.DeleteContactFunctionality"/>
+      <class name="apptest.LoginFunctionality"/>
+      <class name="apptest.InputValidationAndSecurity"/>
+      <class name="apptest.AddContactFunctionality"/>
+      <class name="apptest.Signup"/>
+      <class name="apptest.UIandResponsiveness"/>
+      <class name="apptest.EditContactFunctionality"/>
+      <class name="apptest.SessionAndNavigation"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
